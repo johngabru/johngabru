@@ -1,4 +1,4 @@
-## Hey, sou John Victor! 👋
+<h1 align="center">Hey, I'm John Victor 👋</h1>
 
 <p align="right">
 <table width="100%">
