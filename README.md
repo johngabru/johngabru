@@ -22,7 +22,7 @@ Fique à vontade para me chamar para trocar ideias ou conversar sobre projetos! 
 ## 🚀  Minhas Skills
 
 <p align="center">
-          <img src="https://skillicons.dev/icons?i=ts,nodejs,react,pstgress,git,vite,bun"/>
+          <img src="https://skillicons.dev/icons?i=ts,nodejs,react,postgres,git,vite,bun"/>
 </p>
 
 ## 📚 Atualmente estudando
