@@ -7,7 +7,7 @@
 <p align="center">
   Desenvolvedor de Sistemas no Círculo Militar de São Paulo desde 2025.<br>
   Formado em Análise e Desenvolvimento de Sistemas e cursando Segurança da Informação (UNIP).<br>
-  No trabalho, construí um sistema de controle de acesso de visitantes e ajudo no front-end de um sistema de agendamento.<br>
+<br>
   Prefiro contato por mensagem. 💬
 </p>
 
