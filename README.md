@@ -16,13 +16,6 @@
   Fique à vontade para me chamar para trocar ideias ou conversar sobre projetos! 🎬📚🎮
 </p>
 
-## 📊 Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=johngabru&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johngabru&layout=compact&langs_count=7&theme=dracula&hide_border=true"/>
-</div>
-
 ---
 
 ## 🚀 Minhas Skills
